@@ -1,6 +1,9 @@
 ## Arch Install Scripts Changelog
 - Created: 4/14/26
-- Last updated: 5/31/26
+- Last updated: 12/8/26 ~~5/31/26~~
+
+### Dec 2026
+- Added Eye of GNOME (eog) to Cinnamon install
 
 ### May 2026
 - Added Gnome Screenshot (gnome-screenshot) to Cinnamon install
